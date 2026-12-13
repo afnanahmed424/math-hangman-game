@@ -19,6 +19,11 @@ A Java GUI game that mixes a maths quiz with hangman. The game asks 10 maths que
 - `QuestionGenerator.java` creates the questions and calculates answers with BODMAS
 - `HangmanPanel.java` draws the gallows and the hangman
 
+## Requirements
+
+- Java 8 or newer (JDK) — check with `java -version`
+- No external libraries, only Swing/AWT from the JDK
+
 ## Running the game
 
 ```bash
