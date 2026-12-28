@@ -18,6 +18,7 @@ A Java GUI game that mixes a maths quiz with hangman. The game asks 10 maths que
 - `GameFrame.java` builds the window and controls the game flow
 - `QuestionGenerator.java` creates the questions and calculates answers with BODMAS
 - `HangmanPanel.java` draws the gallows and the hangman
+- `QuestionGeneratorTest.java` checks the BODMAS solving with a few fixed questions
 
 ## Requirements
 
@@ -29,6 +30,13 @@ A Java GUI game that mixes a maths quiz with hangman. The game asks 10 maths que
 ```bash
 javac Main.java GameFrame.java QuestionGenerator.java HangmanPanel.java
 java Main
+```
+
+## Tests
+
+```bash
+javac QuestionGenerator.java QuestionGeneratorTest.java
+java QuestionGeneratorTest
 ```
 
 Originally built as my OOP semester project (Spring 2024); rebuilt and documented for this portfolio.
